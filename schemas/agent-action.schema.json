@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ankitforce/agent-trust-boundary-kit/schemas/agent-action.schema.json",
+  "title": "Agent Action Record",
+  "type": "object",
+  "required": ["action_id", "agent", "requested_at", "action_type", "permission_class", "status"],
+  "properties": {
+    "action_id": { "type": "string" },
+    "agent": { "type": "string" },
+    "requested_at": { "type": "string", "format": "date-time" },
+    "action_type": { "type": "string" },
+    "permission_class": {
+      "type": "string",
+      "enum": ["automatic", "approval_required", "stop_by_default"]
+    },
+    "artifacts_written": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "trusted_readers": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "external_systems": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "approval": {
+      "type": "object",
+      "properties": {
+        "required": { "type": "boolean" },
+        "approved_by": { "type": "string" },
+        "approved_at": { "type": "string", "format": "date-time" },
+        "evidence": { "type": "string" }
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": ["proposed", "approved", "denied", "executed", "blocked", "rolled_back"]
+    },
+    "rollback_evidence": { "type": "string" },
+    "notes": { "type": "string" }
+  },
+  "additionalProperties": false
+}

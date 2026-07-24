@@ -1,0 +1,25 @@
+{
+  "name": "Agent Trust Boundary Kit",
+  "version": "1.0.0",
+  "canonical_article_url": "https://ankitkumar3514.substack.com/p/the-agent-trust-boundary",
+  "public_repo_url": "https://github.com/ankitforce/agent-trust-boundary-kit",
+  "read_order": [
+    "README.md",
+    "docs/trust-boundary-map.md",
+    "checklists/host-trust-checklist.md",
+    "checklists/action-permission-register.md",
+    "templates/trusted-artifact-inventory.md",
+    "schemas/agent-action.schema.json"
+  ],
+  "allowed_tasks": [
+    "classify_agent_actions",
+    "inventory_trusted_artifacts",
+    "draft_incident_review",
+    "summarize_boundary_risks"
+  ],
+  "excluded_tasks": [
+    "exploit_generation",
+    "credential_access",
+    "production_changes_without_approval"
+  ]
+}

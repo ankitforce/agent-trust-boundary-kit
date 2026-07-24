@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: Agent Trust Boundary Kit
+message: If you use this kit, please cite the companion Substack article.
+type: dataset
+authors:
+  - family-names: Kumar
+    given-names: Ankit
+date-released: "2026-07-24"
+url: "https://github.com/ankitforce/agent-trust-boundary-kit"
